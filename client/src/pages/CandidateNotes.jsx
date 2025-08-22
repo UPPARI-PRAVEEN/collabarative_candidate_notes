@@ -91,7 +91,7 @@ const CandidateNotes = () => {
     while ((match = regex.exec(text)) !== null) tagged.push(match[1]);
     return tagged;
   };
-
+//Here the function for @Mention to find user
   const handleInputChange = (e) => {
     const value = e.target.value;
     setInput(value);

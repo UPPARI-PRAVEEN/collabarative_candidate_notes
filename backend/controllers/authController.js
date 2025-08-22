@@ -60,11 +60,6 @@ const loginUser = async (req, res) => {
   }
 };
 
-// @desc    Get current user profile
-// @route   GET /api/auth/me
-// @access  Private
-const getMe = async (req, res) => {
-  res.json(req.user);
-};
 
-module.exports = { registerUser, loginUser, getMe };
+
+module.exports = { registerUser, loginUser };

@@ -2,7 +2,7 @@ const TOKEN_KEY = "cnmvp_token";
 const USER_KEY = "cnmvp_user";
 
 export function saveAuth(token, user) {
-  debugger
+  
   localStorage.setItem(TOKEN_KEY, token);
   localStorage.setItem(USER_KEY, JSON.stringify(user));
 }
